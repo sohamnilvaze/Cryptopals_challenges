@@ -643,7 +643,6 @@ int main()
         {
             input_text = input_text + ch;
         }
-    
     }
     cout<< input_text << "\n";
     // cout << input_text.length() << "\n";
