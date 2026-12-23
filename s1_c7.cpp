@@ -30,7 +30,7 @@ vector<unsigned char> decrypt_aes_ecb(vector<unsigned char> key, string input_tx
     input.resize(decoded_len);
 
     
-    EVP_CIPHER_CTX* ctx = EVP_CIPHER_CTX_new();
+    EVP_CIPHER_CTX* ctx = EVP_CIPHER_CTX_new(); 
     if(!ctx)
     {
         throw runtime_error("Failed to create EVP_CIPHER_CTX context");
