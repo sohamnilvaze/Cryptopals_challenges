@@ -6,7 +6,7 @@
 
 using namespace std;
 
-string dec_to_bin (const int ascii_value)
+string dec_to_bin(const int ascii_value)
 {
     int temp = ascii_value;
     string res = "";
